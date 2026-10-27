@@ -1,5 +1,5 @@
 # 💫 About Me:
-I'm currently working on Social Media Application.<br>I’m looking to collaborate on innovative MERN stack <br>projects or Odoo implementations that bridge the <br>gap between complex code and user-friendly business tools.<br>I’m looking for help with Mastering advanced Unity 3D scripting <br>and exploring the latest trends in cross-platform mobile <br>development (React Native).<br>I’m currently learning Deepening my expertise in Go and <br>Dart to build more efficient, high-performance applications.<br>Ask me about Full Stack development, the logistics of global <br>distribution, or how I’m navigating the IT industry at 21.<br>Fun fact I manage a business portfolio with 40-50 brand partnerships <br>while staying deep in the trenches of web and game development.
+Hello!!
 
 
 ## 🌐 Socials:
